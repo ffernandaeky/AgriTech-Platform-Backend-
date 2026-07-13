@@ -1,0 +1,39 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache, virtual environments, and test/tool output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Jupyter autosaves and notebooks containing local credentials/output
+.ipynb_checkpoints/
+Web_scraping/Web scraping.ipynb
+Pemrosesan/Prepocessing & Labelling Dataset.ipynb
+
+# Local datasets and generated prediction/evaluation results
+Model/dataset_bert.csv
+Pemrosesan/dataset_bert.csv
+Model/bert_reports/
+Model/*predictions*.csv
+Model/hasil_prediksi_bert_*.csv
+Model/best_epoch_accuracy_f1_summary.csv
+Model/colab_training_summary.json
+
+# Trained model artifacts (use a release, Git LFS, or model registry instead)
+Model/*.pkl
+Model/*.safetensors
+Model/*.zip
+Model/indobert_output/
